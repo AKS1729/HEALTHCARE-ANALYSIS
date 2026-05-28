@@ -1,0 +1,3 @@
+PotentialFraud,Total_Claims,Avg_Claim_Amount,Total_Amount,Max_Claim,Avg_Deductible,Fraud_Label
+No,17072,9782.6,167008510,125000,1068.0,Legitimate
+Yes,23402,10310.59,241288510,125000,1068.0,Fraudulent
